@@ -1,0 +1,12 @@
+#BlueJ class context
+#Wed Dec 02 16:46:36 MYT 2026
+comment0.target=CinemaBookingSystem
+comment1.target=CinemaBookingSystem()
+comment2.target=void openHomePage()
+comment3.target=java.util.ArrayList getMovieList()
+comment4.target=java.util.ArrayList getHallList()
+comment5.target=HallBooking getHallBooking()
+comment6.target=DataStorage getDataStorage()
+comment7.params=args
+comment7.target=void main(java.lang.String[])
+numComments=8

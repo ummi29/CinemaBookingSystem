@@ -1,0 +1,17 @@
+#BlueJ class context
+#Wed Dec 02 16:45:00 MYT 2026
+comment0.target=HomePageGUI
+comment1.params=movieList hallBooking
+comment1.target=HomePageGUI(java.util.ArrayList, HallBooking)
+comment10.target=java.lang.String getCustomerPhone()
+comment2.target=void createGUI()
+comment3.params=list value index isSelected cellHasFocus
+comment3.target=java.awt.Component getListCellRendererComponent(javax.swing.JList, java.lang.Object, int, boolean, boolean)
+comment4.target=void displayMovieDetails()
+comment5.params=imagePath
+comment5.target=void displayPoster(java.lang.String)
+comment6.target=void uploadPoster()
+comment7.target=void openMovieBooking()
+comment8.target=java.lang.String getCustomerName()
+comment9.target=java.lang.String getCustomerEmail()
+numComments=11

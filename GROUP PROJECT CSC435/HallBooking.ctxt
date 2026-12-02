@@ -1,0 +1,11 @@
+#BlueJ class context
+#Wed Dec 02 16:44:32 MYT 2026
+comment0.target=HallBooking
+comment1.params=hallList
+comment1.target=HallBooking(java.util.ArrayList)
+comment2.params=movie
+comment2.target=Hall findHall(Movie)
+comment3.params=movie
+comment3.target=java.lang.String getHallDetails(Movie)
+comment4.target=java.util.ArrayList getHallList()
+numComments=5

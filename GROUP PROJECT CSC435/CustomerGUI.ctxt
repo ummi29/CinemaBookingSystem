@@ -1,0 +1,10 @@
+#BlueJ class context
+#Wed Dec 02 14:20:07 MYT 2026
+comment0.target=CustomerGUI
+comment1.target=CustomerGUI()
+comment2.target=java.lang.String generateCustomerID()
+comment3.params=e
+comment3.target=void actionPerformed(java.awt.event.ActionEvent)
+comment4.params=args
+comment4.target=void main(java.lang.String[])
+numComments=5

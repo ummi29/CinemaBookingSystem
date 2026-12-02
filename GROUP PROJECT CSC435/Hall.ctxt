@@ -1,0 +1,14 @@
+#BlueJ class context
+#Wed Dec 02 16:44:32 MYT 2026
+comment0.target=Hall
+comment1.params=hallNo hallType capacity
+comment1.target=Hall(int, java.lang.String, int)
+comment2.target=int getHallNo()
+comment3.target=java.lang.String getHallType()
+comment4.target=int getCapacity()
+comment5.params=hallType
+comment5.target=void setHallType(java.lang.String)
+comment6.params=capacity
+comment6.target=void setCapacity(int)
+comment7.target=java.lang.String toString()
+numComments=8

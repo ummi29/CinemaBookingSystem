@@ -1,0 +1,15 @@
+#BlueJ class context
+#Wed Dec 02 16:44:32 MYT 2026
+comment0.target=MovieBooking
+comment1.params=movieList customer hallBooking
+comment1.target=MovieBooking(java.util.ArrayList, Customer, HallBooking)
+comment2.target=void createGUI()
+comment3.params=list value index isSelected cellHasFocus
+comment3.target=java.awt.Component getListCellRendererComponent(javax.swing.JList, java.lang.Object, int, boolean, boolean)
+comment4.target=void displayMovieDetails()
+comment5.target=void calculateTotal()
+comment6.target=void confirmBooking()
+comment7.target=Movie getSelectedMovie()
+comment8.target=int getTicketQuantity()
+comment9.target=double getTotalPrice()
+numComments=10

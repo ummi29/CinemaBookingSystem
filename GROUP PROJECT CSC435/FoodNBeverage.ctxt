@@ -1,0 +1,14 @@
+#BlueJ class context
+#Wed Dec 02 14:43:02 MYT 2026
+comment0.target=FoodNBeverage
+comment1.params=food drink combo price imagePath
+comment1.target=FoodNBeverage(java.lang.String, java.lang.String, java.lang.String, double, java.lang.String)
+comment2.params=food drink combo price imagePath
+comment2.target=void setFoodNBeverage(java.lang.String, java.lang.String, java.lang.String, double, java.lang.String)
+comment3.target=java.lang.String getFood()
+comment4.target=java.lang.String getDrink()
+comment5.target=java.lang.String getCombo()
+comment6.target=double getPrice()
+comment7.target=java.lang.String getImagePath()
+comment8.target=java.lang.String toString()
+numComments=9

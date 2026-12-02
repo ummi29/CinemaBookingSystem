@@ -1,0 +1,9 @@
+#BlueJ class context
+#Wed Dec 02 14:20:07 MYT 2026
+comment0.target=nonMember
+comment1.params=id name emailaddress phonenumber
+comment1.target=nonMember(java.lang.String, java.lang.String, java.lang.String, java.lang.String)
+comment2.target=double getDiscount()
+comment3.target=void displayCustomer()
+comment4.target=java.lang.String toString()
+numComments=5

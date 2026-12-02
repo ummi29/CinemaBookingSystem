@@ -1,0 +1,17 @@
+#BlueJ class context
+#Wed Dec 02 15:00:21 MYT 2026
+comment0.target=Movie
+comment1.params=movieTitle showTime movieId genre duration ticketPrice rating hallNo
+comment1.target=Movie(java.lang.String, java.lang.String, java.lang.String, java.lang.String, int, double, java.lang.String, int)
+comment10.target=int getHallNo()
+comment11.target=java.lang.String toString()
+comment2.params=movieTitle showTime movieId genre duration ticketPrice rating hallNo
+comment2.target=void setMovie(java.lang.String, java.lang.String, java.lang.String, java.lang.String, int, double, java.lang.String, int)
+comment3.target=java.lang.String getMovieTitle()
+comment4.target=java.lang.String getMovieID()
+comment5.target=java.lang.String getShowTime()
+comment6.target=java.lang.String getGenre()
+comment7.target=int getDuration()
+comment8.target=double getTicketPrice()
+comment9.target=java.lang.String getRating()
+numComments=12

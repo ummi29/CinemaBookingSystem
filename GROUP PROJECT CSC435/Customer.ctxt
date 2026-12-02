@@ -1,0 +1,20 @@
+#BlueJ class context
+#Wed Dec 02 14:20:07 MYT 2026
+comment0.target=Customer
+comment1.params=id name emailaddress phonenumber
+comment1.target=Customer(java.lang.String, java.lang.String, java.lang.String, java.lang.String)
+comment10.target=double getDiscount()
+comment11.target=void displayCustomer()
+comment2.target=java.lang.String getId()
+comment3.target=java.lang.String getName()
+comment4.target=java.lang.String getEmailAddress()
+comment5.target=java.lang.String getPhoneNumber()
+comment6.params=id
+comment6.target=void setId(java.lang.String)
+comment7.params=name
+comment7.target=void setName(java.lang.String)
+comment8.params=emailaddress
+comment8.target=void setEmailAddress(java.lang.String)
+comment9.params=phonenumber
+comment9.target=void setPhoneNumber(java.lang.String)
+numComments=12

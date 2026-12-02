@@ -1,0 +1,23 @@
+#BlueJ class context
+#Wed Dec 02 16:45:00 MYT 2026
+comment0.target=DataStorage
+comment1.target=DataStorage()
+comment10.params=movieID imagePath
+comment10.target=void savePosterPath(java.lang.String, java.lang.String)
+comment11.params=movieID
+comment11.target=java.lang.String getPosterPath(java.lang.String)
+comment12.target=java.util.HashMap getPosterPaths()
+comment13.params=movieID
+comment13.target=void removeMovie(java.lang.String)
+comment14.target=void clearData()
+comment2.target=void createDefaultHalls()
+comment3.target=void saveData()
+comment4.target=void loadData()
+comment5.params=movie
+comment5.target=void addMovie(Movie)
+comment6.target=java.util.ArrayList getMovieList()
+comment7.target=java.util.ArrayList getHallList()
+comment8.target=HallBooking getHallBooking()
+comment9.params=hall
+comment9.target=void addHall(Hall)
+numComments=15

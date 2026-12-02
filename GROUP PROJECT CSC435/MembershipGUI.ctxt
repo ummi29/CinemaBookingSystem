@@ -1,0 +1,8 @@
+#BlueJ class context
+#Wed Dec 02 14:20:07 MYT 2026
+comment0.target=MembershipGUI
+comment1.params=customer onRegistered
+comment1.target=MembershipGUI(Customer, java.util.function.Consumer)
+comment2.params=e
+comment2.target=void actionPerformed(java.awt.event.ActionEvent)
+numComments=3

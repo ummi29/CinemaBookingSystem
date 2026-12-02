@@ -1,0 +1,21 @@
+#BlueJ class context
+#Wed Dec 02 14:45:11 MYT 2026
+comment0.target=FoodBeverageBookingGui
+comment1.target=FoodBeverageBookingGui()
+comment10.target=void clearCart()
+comment11.target=double calculateTotal()
+comment12.target=void checkout()
+comment13.params=args
+comment13.target=void main(java.lang.String[])
+comment2.target=void createMenu()
+comment3.target=void createGUI()
+comment4.params=item
+comment4.target=javax.swing.JPanel createMenuCard(FoodNBeverage)
+comment5.params=item
+comment5.target=java.lang.String getItemName(FoodNBeverage)
+comment6.target=javax.swing.JPanel createCartPanel()
+comment7.params=item quantity
+comment7.target=void addToCart(FoodNBeverage, int)
+comment8.target=void updateCart()
+comment9.target=void removeSelectedItem()
+numComments=14
